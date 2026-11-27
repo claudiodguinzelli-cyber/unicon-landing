@@ -638,9 +638,11 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="border-t border-white/20 pt-8 text-center text-sm text-white/70">
-            <p>© 2026 Unicon Investimentos. Todos os direitos reservados.</p>
-          </div>
+         <div className="border-t border-white/20 pt-8 text-center text-sm text-white/70">
+  <p>UNIÃO SOLUÇÕES FINANCEIRAS LTDA</p>
+  <p>CNPJ: 40.928.338/0001-22</p>
+  <p className="mt-2">© 2026 Unicon Investimentos. Todos os direitos reservados.</p>
+</div>
         </div>
       </footer>
     </div>
